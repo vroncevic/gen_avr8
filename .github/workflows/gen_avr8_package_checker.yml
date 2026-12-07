@@ -4,12 +4,12 @@ on:
     branches: [ master, main ]
     paths:
       - 'gen_avr8/**'
-      - 'setup.py'
+      - 'pyproject.toml'
   pull_request:
     branches: [ master, main ]
     paths:
       - 'gen_avr8/**'
-      - 'setup.py'
+      - 'pyproject.toml'
 permissions:
   contents: read
 
