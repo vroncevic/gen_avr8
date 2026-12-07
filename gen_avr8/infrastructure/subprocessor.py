@@ -4,7 +4,7 @@
 Module
     subprocessor.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     gen_avr8 is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -34,10 +34,10 @@ from ats_utilities.validation.check_type import istype
 from ats_utilities.utils.reflection import to_str
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = '(C) 2026, https://vroncevic.github.io/gen_avr8'
+__copyright__ = '(C) 2027, https://vroncevic.github.io/gen_avr8'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/gen_avr8/blob/dev/LICENSE'
-__version__ = '2.6.6'
+__version__ = '2.6.7'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -82,7 +82,7 @@ class SubProcessor:
         istype(generator, IGeneratorManager, ctx, msg_generator_istype)
 
         self._generator = generator
-        self._logger = generator.get_context().logger
+        self._logger = generator.get_bundle().context_bundle.logger
 
     def run(self, *, params: Mapping[str, object]) -> Mapping[str, object]:
         '''
